@@ -93,43 +93,6 @@ const shows = [
     ],
   ),
   Show(
-    name: 'Built with Flutter',
-    videos: [
-      Video(
-        id: 'uoJqGJ89G74',
-        title: 'I code a Flutter app to download Twitter Spaces',
-        label: 'Twitter Spaces app',
-        description: 'I build Space Pod, a Mac desktop app that turns my weekly Space into a podcast.',
-        length: '2:41:21',
-        image: 'space-pod_1',
-      ),
-      Video(
-        id: '3R0SEFhkpwQ',
-        title: 'I add a custom loading indicator to Space Pod',
-        label: 'Loading indicator',
-        description: 'I replace the stock Cupertino spinner with an indicator that I paint myself.',
-        length: '25:46',
-        image: 'space-pod_2',
-      ),
-      Video(
-        id: '-SBHmuxji20',
-        title: 'I add an error widget to Space Pod',
-        label: 'Error widget',
-        description: 'I lay out and animate an error display that stacks up multiple messages.',
-        length: '40:26',
-        image: 'space-pod_3',
-      ),
-      Video(
-        id: 'dTlwwzi5TM0',
-        title: 'I build an audio entrypoint selector for Space Pod',
-        label: 'Audio entrypoint',
-        description: 'I build a draggable control that picks where a recording should start.',
-        length: '53:04',
-        image: 'space-pod_4',
-      ),
-    ],
-  ),
-  Show(
     name: 'Building Flutter',
     videos: [
       Video(

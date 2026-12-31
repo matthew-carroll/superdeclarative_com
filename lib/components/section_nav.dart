@@ -19,7 +19,7 @@ class SectionNav extends StatelessComponent {
             [
               _SectionLink('Services', sectionId: 'services'),
               _SectionLink('Community', sectionId: 'community'),
-              _SectionLink('My Work', sectionId: 'myWork'),
+              _SectionLink('Open Source', sectionId: 'openSource'),
               _SectionLink('Hire Me', sectionId: 'hireMe'),
             ],
           ),
