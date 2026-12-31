@@ -12,8 +12,8 @@ class Packages extends StatelessComponent {
 
   @override
   Component build(BuildContext context) {
-    return div(classes: 'mt-20 md:mt-28', [
-      const h3(classes: 'community-heading', [.text('Flutter packages')]),
+    return div(id: 'openSource', classes: 'mt-20 md:mt-28 scroll-mt-[80px] md:scroll-mt-[96px]', [
+      const h3(classes: 'community-heading', [.text('Open Source Development')]),
       const p(classes: 'community-intro', [
         .text('I create and maintain open source packages that power production Flutter apps.'),
       ]),
@@ -69,13 +69,6 @@ class _Funding extends StatelessComponent {
             InlineSvg('icons/github'),
             .text('Sponsor on GitHub'),
           ],
-        ),
-        a(
-          href: 'https://flutterbountyhunters.com',
-          target: Target.blank,
-          classes: 'pkg-button',
-          attributes: {'rel': 'noopener'},
-          [.text('Fund a feature')],
         ),
       ]),
     ]);

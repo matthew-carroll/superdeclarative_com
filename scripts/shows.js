@@ -70,20 +70,4 @@
       stage.scrollIntoView({ block: "nearest", behavior: reduceMotion ? "auto" : "smooth" });
     });
   });
-
-  // Links elsewhere on the page that play an episode in the shows player.
-  document.querySelectorAll("[data-play]").forEach((link) => {
-    link.addEventListener("click", (e) => {
-      var video = videos.find((video) => video.dataset.video === link.dataset.play);
-      if (!isPlainClick(e) || !video) {
-        return;
-      }
-      e.preventDefault();
-      select(video);
-      play().focus({ preventScroll: true });
-
-      var reduceMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
-      stage.scrollIntoView({ block: "start", behavior: reduceMotion ? "auto" : "smooth" });
-    });
-  });
 })();

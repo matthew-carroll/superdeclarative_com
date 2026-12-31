@@ -9,7 +9,7 @@ class HireMe extends StatelessComponent {
 
   @override
   Component build(BuildContext context) {
-    return const section(id: 'hireMe', classes: 'overflow-x-clip pt-[96px] md:pt-[192px] pb-[120px] md:pb-[240px]', [
+    return const section(id: 'hireMe', classes: 'overflow-x-clip pt-[72px] md:pt-[112px] pb-[120px] md:pb-[240px]', [
       div(classes: 'container max-w-[1000px] px-[24px] md:px-[0px]', [
         div(classes: 'text-center', [
           SectionHeading(title: 'Hire Me', subtitle: 'Available for Hourly Work'),
@@ -112,7 +112,7 @@ class _Details extends StatelessComponent {
               'inline-flex items-baseline gap-1 px-6 py-3 rounded-xl bg-[#FFED4B] hover:bg-[#FFF380] text-[#141417] font-extrabold transition-all duration-200 shadow-[0_0_24px_rgba(255,237,75,0.2)] hover:shadow-[0_0_32px_rgba(255,237,75,0.4)] cursor-pointer border-0',
           attributes: {'onclick': 'openHireMeModal()'},
           [
-            span(classes: 'text-2xl sm:text-3xl tracking-tight', [.text(r'$150')]),
+            span(classes: 'text-2xl sm:text-3xl tracking-tight', [.text(r'$100')]),
             span(classes: 'text-sm sm:text-base font-bold uppercase tracking-wider text-[#141417]/80', [
               .text('/HR'),
             ]),
